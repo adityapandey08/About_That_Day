@@ -1,0 +1,1 @@
+#about that day application is used to saved notes, important dates, and some thoughts and can return the notes, and thoughts in conicse manner also if keyword given then search over the database and return the info to users
