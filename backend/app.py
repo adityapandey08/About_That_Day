@@ -1,6 +1,8 @@
 from flask import Flask
+from app.routes.notes_route import note_bp
 
 app = Flask(__name__)
+app.register_blueprint(note_bp)
 
 @app.route("/")
 def index():
