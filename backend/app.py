@@ -1,7 +1,10 @@
 from flask import Flask
+from flask_cors import CORS
 from app.routes.notes_route import note_bp
 
 app = Flask(__name__)
+CORS(app, resources={r"/*": {"origins": "*"}})
+
 app.register_blueprint(note_bp)
 
 @app.route("/")
